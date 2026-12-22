@@ -1,0 +1,572 @@
+{
+  "epochs": 8,
+  "lr": 0.0015,
+  "losses": [
+    0.2129585893114664,
+    0.17690258847890064,
+    0.1513701745974979,
+    0.13370710214898496,
+    0.12153438590010257,
+    0.1130051396167633,
+    0.10680297969387645,
+    0.10208227512924979
+  ],
+  "source": "48fc40f24f6d2a207a2b1091d3437eb3cc3eb6b676dc3ef9c37384005483683b",
+  "checkpoint": "round3-head-815f3dc8aaab5bff.npz",
+  "balance": {
+    "total": 308,
+    "reasons": {
+      "uncertain": 78,
+      "unrelated": 75,
+      "rotated": 31,
+      "repeat": 38,
+      "fragment": 63,
+      "solid": 11,
+      "disagree": 9,
+      "unlinked_number": 3
+    },
+    "parts": {
+      "fit": {
+        "n": 29,
+        "heats": 15,
+        "formats": {
+          "В": 23,
+          "V": 2,
+          "Z": 4
+        },
+        "chars": {
+          "1": 52,
+          "9": 13,
+          "2": 54,
+          "5": 17,
+          "0": 85,
+          "-": 23,
+          "7": 10,
+          "3": 19,
+          "В": 11,
+          "8": 17,
+          " ": 13,
+          "Z": 1,
+          "4": 4,
+          "6": 2
+        }
+      },
+      "check": {
+        "n": 9,
+        "heats": 6,
+        "formats": {
+          "V": 1,
+          "В": 6,
+          "Z": 2
+        },
+        "chars": {
+          "1": 13,
+          "5": 2,
+          "9": 6,
+          "0": 28,
+          "3": 5,
+          "-": 6,
+          "2": 10,
+          "В": 2,
+          "6": 1,
+          " ": 2,
+          "8": 2
+        }
+      }
+    },
+    "intersection": 0,
+    "expert": false
+  },
+  "alphabet": [
+    "blank",
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "B",
+    "V",
+    "Z",
+    "-",
+    " "
+  ],
+  "indices": [
+    0,
+    26,
+    93,
+    25,
+    94,
+    632,
+    631,
+    933,
+    29,
+    27,
+    1109,
+    3588,
+    5405,
+    4136,
+    28,
+    6624
+  ],
+  "max_diff": 1.0819660511640627e-05,
+  "n_classes": 6625,
+  "predictions": [
+    {
+      "id": "2b5f680c113c0e2bb262aaf5",
+      "part": "fit",
+      "label": "19250-1002",
+      "format": "В",
+      "before": "19250-1002",
+      "after": "19250-1002"
+    },
+    {
+      "id": "73d66b628ae3a2c4eb33ca94",
+      "part": "fit",
+      "label": "19270-1000",
+      "format": "В",
+      "before": "19270-1000",
+      "after": "19270-1000"
+    },
+    {
+      "id": "218cedc9970d021d91154e37",
+      "part": "fit",
+      "label": "19",
+      "format": "V",
+      "before": "18",
+      "after": "19"
+    },
+    {
+      "id": "f284efa02ce99537788df1c1",
+      "part": "fit",
+      "label": "2023-В208315 200",
+      "format": "В",
+      "before": "2923-8206315 200",
+      "after": "2923-#296315 200"
+    },
+    {
+      "id": "5a108a14854d93f9e886b784",
+      "part": "fit",
+      "label": "2023-В208578 100",
+      "format": "В",
+      "before": "2023-В208578 100",
+      "after": "2023-В208578 100"
+    },
+    {
+      "id": "8cc88c064162a5759935d58f",
+      "part": "fit",
+      "label": "19120-1001",
+      "format": "В",
+      "before": "19120-1001",
+      "after": "19120-1001"
+    },
+    {
+      "id": "60fa9303c8c665b53f3c0701",
+      "part": "check",
+      "label": "15",
+      "format": "V",
+      "before": "15",
+      "after": "15"
+    },
+    {
+      "id": "41c1e9ae0548502a1ddbd588",
+      "part": "fit",
+      "label": "19150-2000",
+      "format": "В",
+      "before": "10150-2000",
+      "after": "19150-2000"
+    },
+    {
+      "id": "b53a192a09e4fdbcc7976341",
+      "part": "fit",
+      "label": "2023-В108585 100",
+      "format": "В",
+      "before": "2023-В108585 100",
+      "after": "2023-В108585 100"
+    },
+    {
+      "id": "38a60cd9f69948497baf6d62",
+      "part": "fit",
+      "label": "Z33476 2226 12",
+      "format": "Z",
+      "before": "733476222612",
+      "after": "Z33476 2226 12"
+    },
+    {
+      "id": "b1bfa278502922ac82debc9f",
+      "part": "check",
+      "label": "19030-1002",
+      "format": "В",
+      "before": "19030-1002",
+      "after": "19030-1002"
+    },
+    {
+      "id": "0aa90ad0a2c8020239f93b92",
+      "part": "check",
+      "label": "2023-В205961 100",
+      "format": "В",
+      "before": "2023-8205961 100",
+      "after": "2023-В205961 100"
+    },
+    {
+      "id": "69b129aabe91179da1624221",
+      "part": "fit",
+      "label": "2023-В107151 100",
+      "format": "В",
+      "before": "2023-В107151100",
+      "after": "2023-В107151 100"
+    },
+    {
+      "id": "14479d1d73ff34568d83d9aa",
+      "part": "check",
+      "label": "19100-2000",
+      "format": "В",
+      "before": "19100-2660",
+      "after": "19100-2000"
+    },
+    {
+      "id": "d10d966b90152c98225a35b1",
+      "part": "fit",
+      "label": "2177 12",
+      "format": "Z",
+      "before": "217712",
+      "after": "2177 12"
+    },
+    {
+      "id": "96c04efa97459a8c79853212",
+      "part": "fit",
+      "label": "19170-1002",
+      "format": "В",
+      "before": "17170-1002",
+      "after": "19170-1002"
+    },
+    {
+      "id": "b8d195986e5c0514b649bf84",
+      "part": "fit",
+      "label": "19180-2000",
+      "format": "В",
+      "before": "19100-2000",
+      "after": "19100-2000"
+    },
+    {
+      "id": "0d74752b71429cc433130ee6",
+      "part": "fit",
+      "label": "2023-В108421 100",
+      "format": "В",
+      "before": "2023-В108421 100",
+      "after": "2023-В108421 100"
+    },
+    {
+      "id": "e6e631f258e5825704e11197",
+      "part": "check",
+      "label": "8",
+      "format": "Z",
+      "before": "18",
+      "after": "18"
+    },
+    {
+      "id": "ca9225511d176eaf6efffa37",
+      "part": "fit",
+      "label": "43",
+      "format": "Z",
+      "before": "43",
+      "after": "43"
+    },
+    {
+      "id": "88869f687d4961ab935b51b0",
+      "part": "fit",
+      "label": "19130-2000",
+      "format": "В",
+      "before": "19130-2000",
+      "after": "19130-2000"
+    },
+    {
+      "id": "47102d6de5cbf0c13d480211",
+      "part": "fit",
+      "label": "21",
+      "format": "Z",
+      "before": "21",
+      "after": "21"
+    },
+    {
+      "id": "fd457cbd11a4906e2c917c10",
+      "part": "fit",
+      "label": "19170-1001",
+      "format": "В",
+      "before": "19170-1001",
+      "after": "19170-1001"
+    },
+    {
+      "id": "bb93615f2ec102924e874a41",
+      "part": "check",
+      "label": "19090-2000",
+      "format": "В",
+      "before": "19690-2060",
+      "after": "19090-2000"
+    },
+    {
+      "id": "2c4547449952cc04181f3ee4",
+      "part": "check",
+      "label": "2023-В208321 100",
+      "format": "В",
+      "before": "2023-В208321100",
+      "after": "2023-В208321 100"
+    },
+    {
+      "id": "17f7424708bba99a2b07f0b2",
+      "part": "fit",
+      "label": "2023-В108585 100",
+      "format": "В",
+      "before": "2023-В108585 100",
+      "after": "2023-В109585 100"
+    },
+    {
+      "id": "13c12bf46682469eab236386",
+      "part": "fit",
+      "label": "2023-В305228 100",
+      "format": "В",
+      "before": "2023-8305228100",
+      "after": "2023-В309228 100"
+    },
+    {
+      "id": "4e271448b3f48904db7ae495",
+      "part": "fit",
+      "label": "19150-1002",
+      "format": "В",
+      "before": "19150-1002",
+      "after": "19150-1002"
+    },
+    {
+      "id": "1cb974a419867afb14235359",
+      "part": "fit",
+      "label": "2023-В208578",
+      "format": "В",
+      "before": "2023-В208578",
+      "after": "2023-В208578"
+    },
+    {
+      "id": "fc00c4810bb122c7b6e77eb5",
+      "part": "fit",
+      "label": "19230-1002",
+      "format": "В",
+      "before": "19220-1002",
+      "after": "19230-1002"
+    },
+    {
+      "id": "8457d8a9cc3468d818e83157",
+      "part": "fit",
+      "label": "19050-2000",
+      "format": "В",
+      "before": "19050-2000",
+      "after": "19050-2000"
+    },
+    {
+      "id": "47d7fed65b5d49b729ed789b",
+      "part": "check",
+      "label": "19100-3000",
+      "format": "В",
+      "before": "19100-3000",
+      "after": "19100-3000"
+    },
+    {
+      "id": "05f67a8a4e4742e75a22610f",
+      "part": "fit",
+      "label": "19200-1002",
+      "format": "В",
+      "before": "19200-1002",
+      "after": "19200-1002"
+    },
+    {
+      "id": "0bb9ef8da4d13a2fc08bf98e",
+      "part": "fit",
+      "label": "2023-В108585 100",
+      "format": "В",
+      "before": "2023-8108585 100",
+      "after": "2023-В108585 100"
+    },
+    {
+      "id": "55aaebc7e879647e847abc0c",
+      "part": "fit",
+      "label": "2023-В208315 200",
+      "format": "В",
+      "before": "2022-В208315 200",
+      "after": "2023-В208315 200"
+    },
+    {
+      "id": "5da8ca437ecda9a496dcdd63",
+      "part": "fit",
+      "label": "42",
+      "format": "V",
+      "before": "42",
+      "after": "42"
+    },
+    {
+      "id": "6812aee6b3486b6b3c7d6e5f",
+      "part": "fit",
+      "label": "2023-В208578 100",
+      "format": "В",
+      "before": "2023-8208578100",
+      "after": "2023-В208578 100"
+    },
+    {
+      "id": "a84d1e54b30ae438518e63a2",
+      "part": "check",
+      "label": "10",
+      "format": "Z",
+      "before": "10",
+      "after": "10"
+    }
+  ],
+  "fit": {
+    "all": {
+      "before": {
+        "n": 29,
+        "exact": 16,
+        "edits": 19,
+        "length": 321,
+        "cer": 0.059190031152647975,
+        "empty": 0
+      },
+      "after": {
+        "n": 29,
+        "exact": 25,
+        "edits": 7,
+        "length": 321,
+        "cer": 0.021806853582554516,
+        "empty": 0
+      }
+    },
+    "В": {
+      "before": {
+        "n": 23,
+        "exact": 13,
+        "edits": 14,
+        "length": 292,
+        "cer": 0.04794520547945205,
+        "empty": 0
+      },
+      "after": {
+        "n": 23,
+        "exact": 19,
+        "edits": 7,
+        "length": 292,
+        "cer": 0.023972602739726026,
+        "empty": 0
+      }
+    },
+    "V": {
+      "before": {
+        "n": 2,
+        "exact": 1,
+        "edits": 1,
+        "length": 4,
+        "cer": 0.25,
+        "empty": 0
+      },
+      "after": {
+        "n": 2,
+        "exact": 2,
+        "edits": 0,
+        "length": 4,
+        "cer": 0.0,
+        "empty": 0
+      }
+    },
+    "Z": {
+      "before": {
+        "n": 4,
+        "exact": 2,
+        "edits": 4,
+        "length": 25,
+        "cer": 0.16,
+        "empty": 0
+      },
+      "after": {
+        "n": 4,
+        "exact": 4,
+        "edits": 0,
+        "length": 25,
+        "cer": 0.0,
+        "empty": 0
+      }
+    }
+  },
+  "check": {
+    "all": {
+      "before": {
+        "n": 9,
+        "exact": 4,
+        "edits": 7,
+        "length": 77,
+        "cer": 0.09090909090909091,
+        "empty": 0
+      },
+      "after": {
+        "n": 9,
+        "exact": 8,
+        "edits": 1,
+        "length": 77,
+        "cer": 0.012987012987012988,
+        "empty": 0
+      }
+    },
+    "В": {
+      "before": {
+        "n": 6,
+        "exact": 2,
+        "edits": 6,
+        "length": 72,
+        "cer": 0.08333333333333333,
+        "empty": 0
+      },
+      "after": {
+        "n": 6,
+        "exact": 6,
+        "edits": 0,
+        "length": 72,
+        "cer": 0.0,
+        "empty": 0
+      }
+    },
+    "V": {
+      "before": {
+        "n": 1,
+        "exact": 1,
+        "edits": 0,
+        "length": 2,
+        "cer": 0.0,
+        "empty": 0
+      },
+      "after": {
+        "n": 1,
+        "exact": 1,
+        "edits": 0,
+        "length": 2,
+        "cer": 0.0,
+        "empty": 0
+      }
+    },
+    "Z": {
+      "before": {
+        "n": 2,
+        "exact": 1,
+        "edits": 1,
+        "length": 3,
+        "cer": 0.3333333333333333,
+        "empty": 0
+      },
+      "after": {
+        "n": 2,
+        "exact": 1,
+        "edits": 1,
+        "length": 3,
+        "cer": 0.3333333333333333,
+        "empty": 0
+      }
+    }
+  }
+}

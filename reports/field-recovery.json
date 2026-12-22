@@ -1,0 +1,232 @@
+{
+  "before": {
+    "n": 437,
+    "correct": [
+      114,
+      150,
+      69
+    ],
+    "edits": 4362,
+    "length": 7569,
+    "cer": 0.5763,
+    "confident": 2,
+    "review": 399,
+    "mean": 5.027
+  },
+  "replay": {
+    "n": 437,
+    "correct": [
+      115,
+      160,
+      70
+    ],
+    "edits": 4269,
+    "length": 7569,
+    "cer": 0.564,
+    "confident": 2,
+    "review": 399,
+    "mean": 5.027
+  },
+  "photos": [
+    {
+      "photo": "Труба №19973 Плавка №2023-Z30672 Лист №11.jpg",
+      "before": [
+        "",
+        ""
+      ],
+      "replay": [
+        "Z30672",
+        "11"
+      ],
+      "actual": [
+        "Z30672",
+        "11"
+      ],
+      "review": {
+        "heat": true,
+        "sheet": true
+      },
+      "seconds": 4.8
+    },
+    {
+      "photo": "Труба №20285 Плавка №2022-Z26361 Лист №14.jpg",
+      "before": [
+        "",
+        ""
+      ],
+      "replay": [
+        "Z26361",
+        "14"
+      ],
+      "actual": [
+        "Z26361",
+        "14"
+      ],
+      "review": {
+        "heat": true,
+        "sheet": true
+      },
+      "seconds": 4.0
+    },
+    {
+      "photo": "Труба №20289 Плавка №2023-Z30014 Лист №22.jpg",
+      "before": [
+        "",
+        ""
+      ],
+      "replay": [
+        "Z30014",
+        "22"
+      ],
+      "actual": [
+        "Z30014",
+        "22"
+      ],
+      "review": {
+        "heat": true,
+        "sheet": true
+      },
+      "seconds": 4.4
+    },
+    {
+      "photo": "Труба №35874 Плавка №2023-Z31129 Лист №15.jpg",
+      "before": [
+        "",
+        ""
+      ],
+      "replay": [
+        "Z31129",
+        "15"
+      ],
+      "actual": [
+        "Z31129",
+        "15"
+      ],
+      "review": {
+        "heat": true,
+        "sheet": true
+      },
+      "seconds": 3.6
+    },
+    {
+      "photo": "Труба №35882 Плавка №2023-Z31129 Лист №29.jpg",
+      "before": [
+        "",
+        ""
+      ],
+      "replay": [
+        "Z31129",
+        "29"
+      ],
+      "actual": [
+        "Z31129",
+        "29"
+      ],
+      "review": {
+        "heat": true,
+        "sheet": true
+      },
+      "seconds": 3.6
+    },
+    {
+      "photo": "Труба №37343 Плавка №2023-V31066 Лист №23.jpg",
+      "before": [
+        "",
+        ""
+      ],
+      "replay": [
+        "V31066",
+        "23"
+      ],
+      "actual": [
+        "V31066",
+        "23"
+      ],
+      "review": {
+        "heat": true,
+        "sheet": true
+      },
+      "seconds": 4.2
+    },
+    {
+      "photo": "Труба №40672 Плавка №2023-В108376 Лист №191601001.jpg",
+      "before": [
+        "",
+        ""
+      ],
+      "replay": [
+        "2023-В108376",
+        "191601001"
+      ],
+      "actual": [
+        "2023-В108376",
+        "191601001"
+      ],
+      "review": {
+        "heat": true,
+        "sheet": true
+      },
+      "seconds": 4.0
+    },
+    {
+      "photo": "Труба №41428 Плавка №2023-Z32224 Лист №18.jpg",
+      "before": [
+        "",
+        ""
+      ],
+      "replay": [
+        "Z32224",
+        "18"
+      ],
+      "actual": [
+        "Z32224",
+        "18"
+      ],
+      "review": {
+        "heat": true,
+        "sheet": true
+      },
+      "seconds": 3.9
+    },
+    {
+      "photo": "Труба №42118 Плавка №2023-V31994 Лист №11.jpg",
+      "before": [
+        "",
+        ""
+      ],
+      "replay": [
+        "V31994",
+        "11"
+      ],
+      "actual": [
+        "V31994",
+        "11"
+      ],
+      "review": {
+        "heat": true,
+        "sheet": true
+      },
+      "seconds": 3.8
+    },
+    {
+      "photo": "Труба №42142 Плавка №2023-V31994 Лист №21.jpg",
+      "before": [
+        "",
+        ""
+      ],
+      "replay": [
+        "V31994",
+        "21"
+      ],
+      "actual": [
+        "V31994",
+        "21"
+      ],
+      "review": {
+        "heat": true,
+        "sheet": true
+      },
+      "seconds": 4.1
+    }
+  ]
+}

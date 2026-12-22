@@ -1,0 +1,982 @@
+[
+  {
+    "filename": "Труба №19983 Плавка №2023-Z30672 Лист №4.jpg",
+    "split": "validation",
+    "record": {
+      "photo": "input.jpg",
+      "ocr_text": "12730672.1283\n41P1912 2209 12020",
+      "ocr_confidence": 0.0,
+      "ocr_status": "partial",
+      "threshold": 0.94,
+      "thresholds": {
+        "heat": 0.94,
+        "sheet": 0.975
+      },
+      "needs_review": {
+        "heat": true,
+        "sheet": true
+      },
+      "field_confidence": {
+        "heat": 0.0,
+        "sheet": 0.0
+      },
+      "recognized": {
+        "heat": "Z30672",
+        "sheet": ""
+      },
+      "final": {
+        "heat": "Z30672",
+        "sheet": ""
+      },
+      "manually_edited": {
+        "heat": false,
+        "sheet": false
+      }
+    }
+  },
+  {
+    "filename": "Труба №41424 Плавка №2023-Z32224 Лист №20.jpg",
+    "split": "validation",
+    "record": {
+      "photo": "input.jpg",
+      "ocr_text": "000Z32224:218120\nC.4P.2 1724952020",
+      "ocr_confidence": 0.0,
+      "ocr_status": "partial",
+      "threshold": 0.94,
+      "thresholds": {
+        "heat": 0.94,
+        "sheet": 0.975
+      },
+      "needs_review": {
+        "heat": true,
+        "sheet": true
+      },
+      "field_confidence": {
+        "heat": 0.69,
+        "sheet": 0.0
+      },
+      "recognized": {
+        "heat": "Z32224",
+        "sheet": "20"
+      },
+      "final": {
+        "heat": "Z32224",
+        "sheet": "20"
+      },
+      "manually_edited": {
+        "heat": false,
+        "sheet": false
+      }
+    }
+  },
+  {
+    "filename": "Труба №20181 Плавка №2023-V30180 Лист №6.jpg",
+    "split": "validation",
+    "record": {
+      "photo": "input.jpg",
+      "ocr_text": "1V02301800023V301802828\n152-1C39P28221712020\nV02301800023 V30180 28286",
+      "ocr_confidence": 0.0,
+      "ocr_status": "partial",
+      "threshold": 0.94,
+      "thresholds": {
+        "heat": 0.94,
+        "sheet": 0.975
+      },
+      "needs_review": {
+        "heat": true,
+        "sheet": true
+      },
+      "field_confidence": {
+        "heat": 0.69,
+        "sheet": 0.0
+      },
+      "recognized": {
+        "heat": "V30180",
+        "sheet": "6"
+      },
+      "final": {
+        "heat": "V30180",
+        "sheet": "6"
+      },
+      "manually_edited": {
+        "heat": false,
+        "sheet": false
+      }
+    }
+  },
+  {
+    "filename": "Труба №35885 Плавка №2023-Z31129 Лист №13.jpg",
+    "split": "validation",
+    "record": {
+      "photo": "input.jpg",
+      "ocr_text": "161731129 264813\n49:1024012020",
+      "ocr_confidence": 0.0,
+      "ocr_status": "partial",
+      "threshold": 0.94,
+      "thresholds": {
+        "heat": 0.94,
+        "sheet": 0.975
+      },
+      "needs_review": {
+        "heat": true,
+        "sheet": true
+      },
+      "field_confidence": {
+        "heat": 0.0,
+        "sheet": 0.0
+      },
+      "recognized": {
+        "heat": "Z31129",
+        "sheet": "13"
+      },
+      "final": {
+        "heat": "Z31129",
+        "sheet": "13"
+      },
+      "manually_edited": {
+        "heat": false,
+        "sheet": false
+      }
+    }
+  },
+  {
+    "filename": "Труба №42206 Плавка №2023-Z32224 Лист №6.jpg",
+    "split": "validation",
+    "record": {
+      "photo": "input.jpg",
+      "ocr_text": "20007322242181\nC.4P2 17249512020",
+      "ocr_confidence": 0.0,
+      "ocr_status": "partial",
+      "threshold": 0.94,
+      "thresholds": {
+        "heat": 0.94,
+        "sheet": 0.975
+      },
+      "needs_review": {
+        "heat": true,
+        "sheet": true
+      },
+      "field_confidence": {
+        "heat": 0.0,
+        "sheet": 0.0
+      },
+      "recognized": {
+        "heat": "Z32224",
+        "sheet": ""
+      },
+      "final": {
+        "heat": "Z32224",
+        "sheet": ""
+      },
+      "manually_edited": {
+        "heat": false,
+        "sheet": false
+      }
+    }
+  },
+  {
+    "filename": "Труба №39774 Плавка №2023-В108376 Лист №190802000.jpg",
+    "split": "validation",
+    "record": {
+      "photo": "input.jpg",
+      "ocr_text": "2023-8105376100\nMK 10r29Bn\n0097-0884\nJ7\n19080-2000",
+      "ocr_confidence": 0.0,
+      "ocr_status": "partial",
+      "threshold": 0.94,
+      "thresholds": {
+        "heat": 0.94,
+        "sheet": 0.975
+      },
+      "needs_review": {
+        "heat": true,
+        "sheet": true
+      },
+      "field_confidence": {
+        "heat": 0.8308312137921651,
+        "sheet": 0.0
+      },
+      "recognized": {
+        "heat": "2023-В105376",
+        "sheet": "190802000"
+      },
+      "final": {
+        "heat": "2023-В105376",
+        "sheet": "190802000"
+      },
+      "manually_edited": {
+        "heat": false,
+        "sheet": false
+      }
+    }
+  },
+  {
+    "filename": "Труба №41372 Плавка №2023-Z32221 Лист №24.jpg",
+    "split": "validation",
+    "record": {
+      "photo": "input.jpg",
+      "ocr_text": "07322212172\n24\n41P.2217249512:023",
+      "ocr_confidence": 0.0,
+      "ocr_status": "partial",
+      "threshold": 0.94,
+      "thresholds": {
+        "heat": 0.94,
+        "sheet": 0.975
+      },
+      "needs_review": {
+        "heat": true,
+        "sheet": true
+      },
+      "field_confidence": {
+        "heat": 0.0,
+        "sheet": 0.0
+      },
+      "recognized": {
+        "heat": "Z32221",
+        "sheet": ""
+      },
+      "final": {
+        "heat": "Z32221",
+        "sheet": ""
+      },
+      "manually_edited": {
+        "heat": false,
+        "sheet": false
+      }
+    }
+  },
+  {
+    "filename": "Труба №33644 Плавка №2023-В205233 Лист №190702000.jpg",
+    "split": "validation",
+    "record": {
+      "photo": "input.jpg",
+      "ocr_text": "MMK KhO D\n2517310056\n2023-B205233100\n19070·2000\n160063122#12020\n0004727\n19070 2000",
+      "ocr_confidence": 0.0,
+      "ocr_status": "partial",
+      "threshold": 0.94,
+      "thresholds": {
+        "heat": 0.94,
+        "sheet": 0.975
+      },
+      "needs_review": {
+        "heat": false,
+        "sheet": true
+      },
+      "field_confidence": {
+        "heat": 0.9882201552391052,
+        "sheet": 0.0
+      },
+      "recognized": {
+        "heat": "2023-В205233",
+        "sheet": "190702000"
+      },
+      "final": {
+        "heat": "2023-В205233",
+        "sheet": "190702000"
+      },
+      "manually_edited": {
+        "heat": false,
+        "sheet": false
+      }
+    }
+  },
+  {
+    "filename": "Труба №19982 Плавка №2023-Z30672 Лист №9.jpg",
+    "split": "validation",
+    "record": {
+      "photo": "input.jpg",
+      "ocr_text": "48006700671730672 1283\nK52-V2 C41P19 12 2209 12020",
+      "ocr_confidence": 0.0,
+      "ocr_status": "partial",
+      "threshold": 0.94,
+      "thresholds": {
+        "heat": 0.94,
+        "sheet": 0.975
+      },
+      "needs_review": {
+        "heat": true,
+        "sheet": true
+      },
+      "field_confidence": {
+        "heat": 0.0,
+        "sheet": 0.0
+      },
+      "recognized": {
+        "heat": "Z30672",
+        "sheet": ""
+      },
+      "final": {
+        "heat": "Z30672",
+        "sheet": ""
+      },
+      "manually_edited": {
+        "heat": false,
+        "sheet": false
+      }
+    }
+  },
+  {
+    "filename": "Труба №19074 Плавка №2023-В203518 Лист №192701002.jpg",
+    "split": "validation",
+    "record": {
+      "photo": "input.jpg",
+      "ocr_text": "2023-8203518 100\n2003134812640\n10295#\n178-817A\n19270-1002",
+      "ocr_confidence": 0.0,
+      "ocr_status": "partial",
+      "threshold": 0.94,
+      "thresholds": {
+        "heat": 0.94,
+        "sheet": 0.975
+      },
+      "needs_review": {
+        "heat": true,
+        "sheet": true
+      },
+      "field_confidence": {
+        "heat": 0.8245467077940702,
+        "sheet": 0.0
+      },
+      "recognized": {
+        "heat": "2023-В203518",
+        "sheet": "192701002"
+      },
+      "final": {
+        "heat": "2023-В203518",
+        "sheet": "192701002"
+      },
+      "manually_edited": {
+        "heat": false,
+        "sheet": false
+      }
+    }
+  },
+  {
+    "filename": "Труба №41380 Плавка №2023-Z32221 Лист №17.jpg",
+    "split": "validation",
+    "record": {
+      "photo": "input.jpg",
+      "ocr_text": "0732221217217\n4F221724512020",
+      "ocr_confidence": 0.0,
+      "ocr_status": "partial",
+      "threshold": 0.94,
+      "thresholds": {
+        "heat": 0.94,
+        "sheet": 0.975
+      },
+      "needs_review": {
+        "heat": true,
+        "sheet": true
+      },
+      "field_confidence": {
+        "heat": 0.0,
+        "sheet": 0.0
+      },
+      "recognized": {
+        "heat": "Z32221",
+        "sheet": "17"
+      },
+      "final": {
+        "heat": "Z32221",
+        "sheet": "17"
+      },
+      "manually_edited": {
+        "heat": false,
+        "sheet": false
+      }
+    }
+  },
+  {
+    "filename": "Труба №38509 Плавка №2023-В107026 Лист №191002000.jpg",
+    "split": "validation",
+    "record": {
+      "photo": "input.jpg",
+      "ocr_text": "MCTOMHEHME 1\nBEC 7713\n15100-2000\n187044361812020\n2017310077\n2023-B107026209\nHiMk K6O D",
+      "ocr_confidence": 0.0,
+      "ocr_status": "partial",
+      "threshold": 0.94,
+      "thresholds": {
+        "heat": 0.94,
+        "sheet": 0.975
+      },
+      "needs_review": {
+        "heat": true,
+        "sheet": true
+      },
+      "field_confidence": {
+        "heat": 0.0,
+        "sheet": 0.0
+      },
+      "recognized": {
+        "heat": "2023-В107026",
+        "sheet": "151002000"
+      },
+      "final": {
+        "heat": "2023-В107026",
+        "sheet": "151002000"
+      },
+      "manually_edited": {
+        "heat": false,
+        "sheet": false
+      }
+    }
+  },
+  {
+    "filename": "Труба №42565 Плавка №2023-Z32267 Лист №6.jpg",
+    "split": "validation",
+    "record": {
+      "photo": "input.jpg",
+      "ocr_text": "1o\n49020002000732267 2291\nK60-2\nC37.117245512020",
+      "ocr_confidence": 0.0,
+      "ocr_status": "partial",
+      "threshold": 0.94,
+      "thresholds": {
+        "heat": 0.94,
+        "sheet": 0.975
+      },
+      "needs_review": {
+        "heat": true,
+        "sheet": true
+      },
+      "field_confidence": {
+        "heat": 0.0,
+        "sheet": 0.0
+      },
+      "recognized": {
+        "heat": "Z32267",
+        "sheet": ""
+      },
+      "final": {
+        "heat": "Z32267",
+        "sheet": ""
+      },
+      "manually_edited": {
+        "heat": false,
+        "sheet": false
+      }
+    }
+  },
+  {
+    "filename": "Труба №41422 Плавка №2023-Z32224 Лист №15.jpg",
+    "split": "validation",
+    "record": {
+      "photo": "input.jpg",
+      "ocr_text": "2000732224 218115\nC4-P2 17249512020",
+      "ocr_confidence": 0.0,
+      "ocr_status": "partial",
+      "threshold": 0.94,
+      "thresholds": {
+        "heat": 0.94,
+        "sheet": 0.975
+      },
+      "needs_review": {
+        "heat": true,
+        "sheet": true
+      },
+      "field_confidence": {
+        "heat": 0.0,
+        "sheet": 0.0
+      },
+      "recognized": {
+        "heat": "Z32224",
+        "sheet": "15"
+      },
+      "final": {
+        "heat": "Z32224",
+        "sheet": "15"
+      },
+      "manually_edited": {
+        "heat": false,
+        "sheet": false
+      }
+    }
+  },
+  {
+    "filename": "Труба №41712 Плавка №2023-Z32230 Лист №17.jpg",
+    "split": "validation",
+    "record": {
+      "photo": "input.jpg",
+      "ocr_text": "m\nmm\n02000Z32230·218817\nC.39P.2.17219512590\n02000Z32230218817",
+      "ocr_confidence": 0.0,
+      "ocr_status": "partial",
+      "threshold": 0.94,
+      "thresholds": {
+        "heat": 0.94,
+        "sheet": 0.975
+      },
+      "needs_review": {
+        "heat": true,
+        "sheet": true
+      },
+      "field_confidence": {
+        "heat": 0.69,
+        "sheet": 0.0
+      },
+      "recognized": {
+        "heat": "Z32230",
+        "sheet": "17"
+      },
+      "final": {
+        "heat": "Z32230",
+        "sheet": "17"
+      },
+      "manually_edited": {
+        "heat": false,
+        "sheet": false
+      }
+    }
+  },
+  {
+    "filename": "Труба №19053 Плавка №2023-В203518 Лист №192502002.jpg",
+    "split": "validation",
+    "record": {
+      "photo": "input.jpg",
+      "ocr_text": "2023-B203518 100\n12.00*3134412040\n中Z3\n2007-08761\n19250-2002",
+      "ocr_confidence": 0.0,
+      "ocr_status": "partial",
+      "threshold": 0.94,
+      "thresholds": {
+        "heat": 0.94,
+        "sheet": 0.975
+      },
+      "needs_review": {
+        "heat": true,
+        "sheet": true
+      },
+      "field_confidence": {
+        "heat": 0.9370607659220695,
+        "sheet": 0.0
+      },
+      "recognized": {
+        "heat": "2023-В203518",
+        "sheet": "192502002"
+      },
+      "final": {
+        "heat": "2023-В203518",
+        "sheet": "192502002"
+      },
+      "manually_edited": {
+        "heat": false,
+        "sheet": false
+      }
+    }
+  },
+  {
+    "filename": "Труба №30782 Плавка №2023-В105980 Лист №191201002.jpg",
+    "split": "validation",
+    "record": {
+      "photo": "input.jpg",
+      "ocr_text": "MK2772C-y\n2023-8105980 100\n1912:-1002\n12.0043754412040\n19122-1002",
+      "ocr_confidence": 0.0,
+      "ocr_status": "partial",
+      "threshold": 0.94,
+      "thresholds": {
+        "heat": 0.94,
+        "sheet": 0.975
+      },
+      "needs_review": {
+        "heat": true,
+        "sheet": true
+      },
+      "field_confidence": {
+        "heat": 0.9156803898513317,
+        "sheet": 0.0
+      },
+      "recognized": {
+        "heat": "2023-В105980",
+        "sheet": "191221002"
+      },
+      "final": {
+        "heat": "2023-В105980",
+        "sheet": "191221002"
+      },
+      "manually_edited": {
+        "heat": false,
+        "sheet": false
+      }
+    }
+  },
+  {
+    "filename": "Труба №42132 Плавка №2023-V31994 Лист №7.jpg",
+    "split": "validation",
+    "record": {
+      "photo": "input.jpg",
+      "ocr_text": "0V31994-2235\n5P19 17249512023\n0V3199422357",
+      "ocr_confidence": 0.0,
+      "ocr_status": "partial",
+      "threshold": 0.94,
+      "thresholds": {
+        "heat": 0.94,
+        "sheet": 0.975
+      },
+      "needs_review": {
+        "heat": true,
+        "sheet": true
+      },
+      "field_confidence": {
+        "heat": 0.69,
+        "sheet": 0.0
+      },
+      "recognized": {
+        "heat": "V31994",
+        "sheet": "7"
+      },
+      "final": {
+        "heat": "V31994",
+        "sheet": "7"
+      },
+      "manually_edited": {
+        "heat": false,
+        "sheet": false
+      }
+    }
+  },
+  {
+    "filename": "Труба №41482 Плавка №2023-Z32224 Лист №3.jpg",
+    "split": "validation",
+    "record": {
+      "photo": "input.jpg",
+      "ocr_text": "Z3222421313\n13\nP.2172495120:0",
+      "ocr_confidence": 0.0,
+      "ocr_status": "partial",
+      "threshold": 0.94,
+      "thresholds": {
+        "heat": 0.94,
+        "sheet": 0.975
+      },
+      "needs_review": {
+        "heat": true,
+        "sheet": true
+      },
+      "field_confidence": {
+        "heat": 0.69,
+        "sheet": 0.0
+      },
+      "recognized": {
+        "heat": "Z32224",
+        "sheet": "3"
+      },
+      "final": {
+        "heat": "Z32224",
+        "sheet": "3"
+      },
+      "manually_edited": {
+        "heat": false,
+        "sheet": false
+      }
+    }
+  },
+  {
+    "filename": "Труба №31728 Плавка №2023-В306050 Лист №191701002.jpg",
+    "split": "validation",
+    "record": {
+      "photo": "input.jpg",
+      "ocr_text": "2023-B306050 100\n2004313412040\nM.1or20610\n2007-0\n19170-1002",
+      "ocr_confidence": 0.0,
+      "ocr_status": "partial",
+      "threshold": 0.94,
+      "thresholds": {
+        "heat": 0.94,
+        "sheet": 0.975
+      },
+      "needs_review": {
+        "heat": true,
+        "sheet": true
+      },
+      "field_confidence": {
+        "heat": 0.9013268835842609,
+        "sheet": 0.0
+      },
+      "recognized": {
+        "heat": "2023-В306050",
+        "sheet": "191701002"
+      },
+      "final": {
+        "heat": "2023-В306050",
+        "sheet": "191701002"
+      },
+      "manually_edited": {
+        "heat": false,
+        "sheet": false
+      }
+    }
+  },
+  {
+    "filename": "Труба №41421 Плавка №2023-Z32224 Лист №11.jpg",
+    "split": "validation",
+    "record": {
+      "photo": "input.jpg",
+      "ocr_text": "2000732224218111\nC.4P2 17 2495:2020",
+      "ocr_confidence": 0.0,
+      "ocr_status": "partial",
+      "threshold": 0.94,
+      "thresholds": {
+        "heat": 0.94,
+        "sheet": 0.975
+      },
+      "needs_review": {
+        "heat": true,
+        "sheet": true
+      },
+      "field_confidence": {
+        "heat": 0.0,
+        "sheet": 0.0
+      },
+      "recognized": {
+        "heat": "Z32224",
+        "sheet": "11"
+      },
+      "final": {
+        "heat": "Z32224",
+        "sheet": "11"
+      },
+      "manually_edited": {
+        "heat": false,
+        "sheet": false
+      }
+    }
+  },
+  {
+    "filename": "Труба №19078 Плавка №2023-В203518 Лист №191702001.jpg",
+    "split": "validation",
+    "record": {
+      "photo": "input.jpg",
+      "ocr_text": "mMk 1an7aF.u\n2022-8202518100\n0o0一067\n12.06:3174812660\n19170-3000",
+      "ocr_confidence": 0.0,
+      "ocr_status": "partial",
+      "threshold": 0.94,
+      "thresholds": {
+        "heat": 0.94,
+        "sheet": 0.975
+      },
+      "needs_review": {
+        "heat": true,
+        "sheet": true
+      },
+      "field_confidence": {
+        "heat": 0.9088615934054057,
+        "sheet": 0.0
+      },
+      "recognized": {
+        "heat": "2022-В202518",
+        "sheet": "191703000"
+      },
+      "final": {
+        "heat": "2022-В202518",
+        "sheet": "191703000"
+      },
+      "manually_edited": {
+        "heat": false,
+        "sheet": false
+      }
+    }
+  },
+  {
+    "filename": "Труба №42723 Плавка №2023-Z32267 Лист №12.jpg",
+    "split": "validation",
+    "record": {
+      "photo": "input.jpg",
+      "ocr_text": "020002000732267 2291\n2\n00-42 C39P19 17249512020",
+      "ocr_confidence": 0.0,
+      "ocr_status": "partial",
+      "threshold": 0.94,
+      "thresholds": {
+        "heat": 0.94,
+        "sheet": 0.975
+      },
+      "needs_review": {
+        "heat": true,
+        "sheet": true
+      },
+      "field_confidence": {
+        "heat": 0.0,
+        "sheet": 0.0
+      },
+      "recognized": {
+        "heat": "Z32267",
+        "sheet": ""
+      },
+      "final": {
+        "heat": "Z32267",
+        "sheet": ""
+      },
+      "manually_edited": {
+        "heat": false,
+        "sheet": false
+      }
+    }
+  },
+  {
+    "filename": "Труба №20182 Плавка №2022-Z26524 Лист №48.jpg",
+    "split": "validation",
+    "record": {
+      "photo": "input.jpg",
+      "ocr_text": "70221524173726524130445\n52-7C6P28221712020",
+      "ocr_confidence": 0.0,
+      "ocr_status": "partial",
+      "threshold": 0.94,
+      "thresholds": {
+        "heat": 0.94,
+        "sheet": 0.975
+      },
+      "needs_review": {
+        "heat": true,
+        "sheet": true
+      },
+      "field_confidence": {
+        "heat": 0.0,
+        "sheet": 0.0
+      },
+      "recognized": {
+        "heat": "Z26524",
+        "sheet": "45"
+      },
+      "final": {
+        "heat": "Z26524",
+        "sheet": "45"
+      },
+      "manually_edited": {
+        "heat": false,
+        "sheet": false
+      }
+    }
+  },
+  {
+    "filename": "Труба №20291 Плавка №2023-Z30014 Лист №7.jpg",
+    "split": "validation",
+    "record": {
+      "photo": "input.jpg",
+      "ocr_text": "7023001400707300142680\n13X0A:C.31F15 202177 12150\n702300140070 Z3001426807",
+      "ocr_confidence": 0.0,
+      "ocr_status": "partial",
+      "threshold": 0.94,
+      "thresholds": {
+        "heat": 0.94,
+        "sheet": 0.975
+      },
+      "needs_review": {
+        "heat": true,
+        "sheet": true
+      },
+      "field_confidence": {
+        "heat": 0.0,
+        "sheet": 0.0
+      },
+      "recognized": {
+        "heat": "Z30014",
+        "sheet": "7"
+      },
+      "final": {
+        "heat": "Z30014",
+        "sheet": "7"
+      },
+      "manually_edited": {
+        "heat": false,
+        "sheet": false
+      }
+    }
+  },
+  {
+    "filename": "Труба №42563 Плавка №2023-Z32251 Лист №19.jpg",
+    "split": "train",
+    "record": {
+      "photo": "input.jpg",
+      "ocr_text": "1O\n48020002000732251222419\nK60-2 C.389:9 17249512020\n6",
+      "ocr_confidence": 0.0,
+      "ocr_status": "partial",
+      "threshold": 0.94,
+      "thresholds": {
+        "heat": 0.94,
+        "sheet": 0.975
+      },
+      "needs_review": {
+        "heat": true,
+        "sheet": true
+      },
+      "field_confidence": {
+        "heat": 0.0,
+        "sheet": 0.0
+      },
+      "recognized": {
+        "heat": "Z32251",
+        "sheet": ""
+      },
+      "final": {
+        "heat": "Z32251",
+        "sheet": ""
+      },
+      "manually_edited": {
+        "heat": false,
+        "sheet": false
+      }
+    }
+  },
+  {
+    "filename": "Труба №42215 Плавка №2023-Z32215 Лист №23.jpg",
+    "split": "train",
+    "record": {
+      "photo": "input.jpg",
+      "ocr_text": "3020002000732215 216323\n60-2\nC.4P2 17249512020",
+      "ocr_confidence": 0.0,
+      "ocr_status": "partial",
+      "threshold": 0.94,
+      "thresholds": {
+        "heat": 0.94,
+        "sheet": 0.975
+      },
+      "needs_review": {
+        "heat": true,
+        "sheet": true
+      },
+      "field_confidence": {
+        "heat": 0.0,
+        "sheet": 0.0
+      },
+      "recognized": {
+        "heat": "Z32215",
+        "sheet": "23"
+      },
+      "final": {
+        "heat": "Z32215",
+        "sheet": "23"
+      },
+      "manually_edited": {
+        "heat": false,
+        "sheet": false
+      }
+    }
+  },
+  {
+    "filename": "Труба №42576 Плавка №2023-Z32250 Лист №14.jpg",
+    "split": "train",
+    "record": {
+      "photo": "input.jpg",
+      "ocr_text": "02000:0007322502220.11\n0-12\nC42117249512020\n7",
+      "ocr_confidence": 0.0,
+      "ocr_status": "partial",
+      "threshold": 0.94,
+      "thresholds": {
+        "heat": 0.94,
+        "sheet": 0.975
+      },
+      "needs_review": {
+        "heat": true,
+        "sheet": true
+      },
+      "field_confidence": {
+        "heat": 0.0,
+        "sheet": 0.0
+      },
+      "recognized": {
+        "heat": "Z32250",
+        "sheet": ""
+      },
+      "final": {
+        "heat": "Z32250",
+        "sheet": ""
+      },
+      "manually_edited": {
+        "heat": false,
+        "sheet": false
+      }
+    }
+  }
+]

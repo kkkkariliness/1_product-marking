@@ -1,0 +1,5 @@
+data/** -text
+reports/** -text
+src/** -text
+models/** -text
+*.cmd text eol=crlf

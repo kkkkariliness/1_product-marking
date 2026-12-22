@@ -1,0 +1,16 @@
+{
+  "n": 437,
+  "versions": 6,
+  "groups": 39,
+  "strict_changes": 7,
+  "affected_heats": 4,
+  "silent_frames": {
+    "base": 3,
+    "p3": 3,
+    "p4": 3,
+    "auto": 3,
+    "work": 3,
+    "strict": 3
+  },
+  "sha256": "5f4a2630cad02e805705010ef58292e0db20e7ce0a54312fa3a9bbdeccdc0cad"
+}

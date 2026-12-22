@@ -1,0 +1,234 @@
+{
+  "thresholds": {
+    "heat": 0.94,
+    "sheet": 0.975
+  },
+  "sweep": {
+    "0.7": {
+      "accepted": 28,
+      "wrong": 1
+    },
+    "0.75": {
+      "accepted": 27,
+      "wrong": 1
+    },
+    "0.8": {
+      "accepted": 27,
+      "wrong": 1
+    },
+    "0.85": {
+      "accepted": 26,
+      "wrong": 0
+    },
+    "0.9": {
+      "accepted": 25,
+      "wrong": 0
+    },
+    "0.94": {
+      "accepted": 18,
+      "wrong": 0
+    },
+    "0.95": {
+      "accepted": 16,
+      "wrong": 0
+    },
+    "0.96": {
+      "accepted": 15,
+      "wrong": 0
+    },
+    "0.97": {
+      "accepted": 13,
+      "wrong": 0
+    },
+    "0.98": {
+      "accepted": 7,
+      "wrong": 0
+    },
+    "0.99": {
+      "accepted": 5,
+      "wrong": 0
+    }
+  },
+  "paddle": {
+    "n": 9,
+    "correct": [
+      1,
+      2,
+      1
+    ],
+    "edits": 105,
+    "length": 139,
+    "cer": 0.7554,
+    "confident": 0,
+    "review": 8,
+    "mean": 79.976
+  },
+  "paddle_readable": {
+    "n": 4,
+    "correct": [
+      1,
+      2,
+      1
+    ],
+    "edits": 40,
+    "length": 68,
+    "cer": 0.5882,
+    "confident": 0,
+    "review": 3,
+    "mean": 82.152
+  },
+  "paddle_partial": {
+    "n": 4,
+    "correct": [
+      0,
+      0,
+      0
+    ],
+    "edits": 53,
+    "length": 59,
+    "cer": 0.8983,
+    "confident": 0,
+    "review": 4,
+    "mean": 76.991
+  },
+  "paddle_unreadable": {
+    "n": 1,
+    "correct": [
+      0,
+      0,
+      0
+    ],
+    "edits": 12,
+    "length": 12,
+    "cer": 1.0,
+    "confident": 0,
+    "review": 1,
+    "mean": 83.217
+  },
+  "local": {
+    "n": 9,
+    "correct": [
+      2,
+      5,
+      2
+    ],
+    "edits": 73,
+    "length": 139,
+    "cer": 0.5252,
+    "confident": 0,
+    "review": 7,
+    "mean": 3.416
+  },
+  "local_readable": {
+    "n": 4,
+    "correct": [
+      2,
+      4,
+      2
+    ],
+    "edits": 10,
+    "length": 68,
+    "cer": 0.1471,
+    "confident": 0,
+    "review": 2,
+    "mean": 2.375
+  },
+  "local_partial": {
+    "n": 4,
+    "correct": [
+      0,
+      1,
+      0
+    ],
+    "edits": 51,
+    "length": 59,
+    "cer": 0.8644,
+    "confident": 0,
+    "review": 4,
+    "mean": 4.065
+  },
+  "local_unreadable": {
+    "n": 1,
+    "correct": [
+      0,
+      0,
+      0
+    ],
+    "edits": 12,
+    "length": 12,
+    "cer": 1.0,
+    "confident": 0,
+    "review": 1,
+    "mean": 4.984
+  },
+  "ten": {
+    "n": 10,
+    "correct": [
+      3,
+      6,
+      3
+    ],
+    "edits": 73,
+    "length": 160,
+    "cer": 0.4562,
+    "confident": 0,
+    "review": 7,
+    "mean": 3.195
+  },
+  "all": {
+    "n": 45,
+    "correct": [
+      9,
+      23,
+      9
+    ],
+    "edits": 377,
+    "length": 698,
+    "cer": 0.5401,
+    "confident": 0,
+    "review": 41,
+    "mean": 3.48
+  },
+  "В": {
+    "n": 15,
+    "correct": [
+      9,
+      9,
+      9
+    ],
+    "edits": 112,
+    "length": 315,
+    "cer": 0.3556,
+    "confident": 0,
+    "review": 11,
+    "mean": 2.361
+  },
+  "V": {
+    "n": 15,
+    "correct": [
+      0,
+      7,
+      0
+    ],
+    "edits": 134,
+    "length": 191,
+    "cer": 0.7016,
+    "confident": 0,
+    "review": 15,
+    "mean": 3.642
+  },
+  "Z": {
+    "n": 15,
+    "correct": [
+      0,
+      7,
+      0
+    ],
+    "edits": 131,
+    "length": 192,
+    "cer": 0.6823,
+    "confident": 0,
+    "review": 15,
+    "mean": 4.436
+  }
+}

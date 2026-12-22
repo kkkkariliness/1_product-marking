@@ -1,0 +1,36 @@
+[
+  {
+    "reference": {
+      "format": "Z",
+      "photo": "Труба №19980 Плавка №2023-Z30672 Лист №2.jpg",
+      "heat": "2023-Z30672",
+      "sheet": "2"
+    },
+    "screen": {
+      "heat": "",
+      "sheet": "",
+      "result": "0Z02100776\nE81 7190\n",
+      "message": "Распознано не полностью: проверьте текст и исправьте его вручную.",
+      "meta": "Угол: 0°, время: 90.2 с, уверенность OCR: 42 %",
+      "save": true
+    },
+    "download": {
+      "photo": "Труба №19980 Плавка №2023-Z30672 Лист №2.jpg",
+      "ocr_text": "0Z02100776\nE81 7190\n",
+      "ocr_confidence": 0.417552371819814,
+      "ocr_status": "partial",
+      "recognized": {
+        "heat": "",
+        "sheet": ""
+      },
+      "final": {
+        "heat": "",
+        "sheet": ""
+      },
+      "manually_edited": {
+        "heat": false,
+        "sheet": false
+      }
+    }
+  }
+]

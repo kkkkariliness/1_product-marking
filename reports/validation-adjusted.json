@@ -1,0 +1,272 @@
+{
+  "thresholds": {
+    "heat": 0.94,
+    "sheet": 0.975
+  },
+  "original_threshold": 0.85,
+  "original_fields": {
+    "n": 437,
+    "correct": [
+      114,
+      125,
+      68
+    ],
+    "edits": 4552,
+    "length": 7569,
+    "cer": 0.6014,
+    "confident": 36,
+    "review": 353,
+    "mean": 5.027
+  },
+  "adjusted": {
+    "n": 437,
+    "correct": [
+      114,
+      150,
+      69
+    ],
+    "edits": 4362,
+    "length": 7569,
+    "cer": 0.5763,
+    "confident": 2,
+    "review": 399,
+    "mean": 5.027
+  },
+  "В": {
+    "n": 242,
+    "correct": [
+      114,
+      86,
+      69
+    ],
+    "edits": 2538,
+    "length": 5082,
+    "cer": 0.4994,
+    "confident": 2,
+    "review": 204,
+    "mean": 4.641,
+    "code_only": 123
+  },
+  "V": {
+    "n": 68,
+    "correct": [
+      0,
+      33,
+      0
+    ],
+    "edits": 554,
+    "length": 863,
+    "cer": 0.6419,
+    "confident": 0,
+    "review": 68,
+    "mean": 5.114,
+    "code_only": 35
+  },
+  "Z": {
+    "n": 127,
+    "correct": [
+      0,
+      31,
+      0
+    ],
+    "edits": 1270,
+    "length": 1624,
+    "cer": 0.782,
+    "confident": 0,
+    "review": 127,
+    "mean": 5.715,
+    "code_only": 46
+  },
+  "0.7": {
+    "accepted": 287,
+    "wrong": 49,
+    "pairs": 90,
+    "wrong_pairs": 22
+  },
+  "0.75": {
+    "accepted": 282,
+    "wrong": 45,
+    "pairs": 87,
+    "wrong_pairs": 19
+  },
+  "0.8": {
+    "accepted": 277,
+    "wrong": 42,
+    "pairs": 86,
+    "wrong_pairs": 19
+  },
+  "0.85": {
+    "accepted": 264,
+    "wrong": 34,
+    "pairs": 83,
+    "wrong_pairs": 17
+  },
+  "0.9": {
+    "accepted": 224,
+    "wrong": 19,
+    "pairs": 69,
+    "wrong_pairs": 10
+  },
+  "0.925": {
+    "accepted": 199,
+    "wrong": 13,
+    "pairs": 59,
+    "wrong_pairs": 7
+  },
+  "0.94": {
+    "accepted": 179,
+    "wrong": 7,
+    "pairs": 50,
+    "wrong_pairs": 3
+  },
+  "0.95": {
+    "accepted": 152,
+    "wrong": 4,
+    "pairs": 40,
+    "wrong_pairs": 1
+  },
+  "0.96": {
+    "accepted": 124,
+    "wrong": 3,
+    "pairs": 35,
+    "wrong_pairs": 1
+  },
+  "0.97": {
+    "accepted": 88,
+    "wrong": 2,
+    "pairs": 13,
+    "wrong_pairs": 0
+  },
+  "0.98": {
+    "accepted": 58,
+    "wrong": 0,
+    "pairs": 5,
+    "wrong_pairs": 0
+  },
+  "0.99": {
+    "accepted": 31,
+    "wrong": 0,
+    "pairs": 1,
+    "wrong_pairs": 0
+  },
+  "0.94/0.95": {
+    "accepted": 164,
+    "wrong": 4,
+    "pairs": 45,
+    "wrong_pairs": 1
+  },
+  "0.94/0.97": {
+    "accepted": 146,
+    "wrong": 3,
+    "pairs": 40,
+    "wrong_pairs": 0
+  },
+  "0.94/0.975": {
+    "accepted": 140,
+    "wrong": 2,
+    "pairs": 38,
+    "wrong_pairs": 0
+  },
+  "0.94/0.98": {
+    "accepted": 131,
+    "wrong": 2,
+    "pairs": 35,
+    "wrong_pairs": 0
+  },
+  "0.95/0.95": {
+    "accepted": 152,
+    "wrong": 4,
+    "pairs": 40,
+    "wrong_pairs": 1
+  },
+  "0.95/0.97": {
+    "accepted": 134,
+    "wrong": 3,
+    "pairs": 35,
+    "wrong_pairs": 0
+  },
+  "0.95/0.975": {
+    "accepted": 128,
+    "wrong": 2,
+    "pairs": 34,
+    "wrong_pairs": 0
+  },
+  "0.95/0.98": {
+    "accepted": 119,
+    "wrong": 2,
+    "pairs": 31,
+    "wrong_pairs": 0
+  },
+  "0.96/0.95": {
+    "accepted": 134,
+    "wrong": 3,
+    "pairs": 36,
+    "wrong_pairs": 1
+  },
+  "0.96/0.97": {
+    "accepted": 116,
+    "wrong": 2,
+    "pairs": 31,
+    "wrong_pairs": 0
+  },
+  "0.96/0.975": {
+    "accepted": 110,
+    "wrong": 1,
+    "pairs": 30,
+    "wrong_pairs": 0
+  },
+  "0.96/0.98": {
+    "accepted": 101,
+    "wrong": 1,
+    "pairs": 27,
+    "wrong_pairs": 0
+  },
+  "0.97/0.95": {
+    "accepted": 106,
+    "wrong": 3,
+    "pairs": 15,
+    "wrong_pairs": 0
+  },
+  "0.97/0.97": {
+    "accepted": 88,
+    "wrong": 2,
+    "pairs": 13,
+    "wrong_pairs": 0
+  },
+  "0.97/0.975": {
+    "accepted": 82,
+    "wrong": 1,
+    "pairs": 13,
+    "wrong_pairs": 0
+  },
+  "0.97/0.98": {
+    "accepted": 73,
+    "wrong": 1,
+    "pairs": 12,
+    "wrong_pairs": 0
+  },
+  "0.98/0.95": {
+    "accepted": 91,
+    "wrong": 2,
+    "pairs": 6,
+    "wrong_pairs": 0
+  },
+  "0.98/0.97": {
+    "accepted": 73,
+    "wrong": 1,
+    "pairs": 6,
+    "wrong_pairs": 0
+  },
+  "0.98/0.975": {
+    "accepted": 67,
+    "wrong": 0,
+    "pairs": 6,
+    "wrong_pairs": 0
+  },
+  "0.98/0.98": {
+    "accepted": 58,
+    "wrong": 0,
+    "pairs": 5,
+    "wrong_pairs": 0
+  }
+}

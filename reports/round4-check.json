@@ -1,0 +1,13 @@
+{
+  "queue": 76,
+  "png": 76,
+  "predictions": 132,
+  "classes": 6625,
+  "verified_heats": 31,
+  "overlap": 0,
+  "previous_fit_check_overlap": 0,
+  "pilot_sha256": "83ac178f73ae3e24231e2ab77cfd86b260331d7452b6fd454c8907afd5693678",
+  "src_sha256": "40a544391e537c2a7a510bede75404ec9973c7854d170050645561a1c4385d17",
+  "split_sha256": "b13d0170bb42d16ce26902a4b90d67f672c0058f5731d142433272b522c0975d",
+  "base_sha256": "48fc40f24f6d2a207a2b1091d3437eb3cc3eb6b676dc3ef9c37384005483683b"
+}

@@ -1,0 +1,54 @@
+[
+  {
+    "format": "Z",
+    "ref_heat": "2023-Z30672",
+    "ref_sheet": "2",
+    "record": {
+      "photo": "Труба №19980 Плавка №2023-Z30672 Лист №2.jpg",
+      "ocr_text": "0Z02100776\nE81 7190\n",
+      "ocr_confidence": 0.417552371819814,
+      "ocr_status": "partial",
+      "recognized": {
+        "heat": "",
+        "sheet": ""
+      },
+      "final": {
+        "heat": "",
+        "sheet": ""
+      },
+      "manually_edited": {
+        "heat": false,
+        "sheet": false
+      }
+    },
+    "message": "Распознано не полностью: проверьте текст и исправьте его вручную.",
+    "ocr_seconds": 90.2,
+    "wall_seconds": 90.33
+  },
+  {
+    "format": "V",
+    "ref_heat": "2023-V31062",
+    "ref_sheet": "10",
+    "record": {
+      "photo": "Труба №37226 Плавка №2023-V31062 Лист №10.jpg",
+      "ocr_text": "1070107 0 V31042 2815 10\nC.42P.2 19 2491 11120\n",
+      "ocr_confidence": 0.6325719753901163,
+      "ocr_status": "partial",
+      "recognized": {
+        "heat": "V31042",
+        "sheet": "10"
+      },
+      "final": {
+        "heat": "V31042",
+        "sheet": "10"
+      },
+      "manually_edited": {
+        "heat": false,
+        "sheet": false
+      }
+    },
+    "message": "Распознано не полностью: проверьте текст и исправьте его вручную.",
+    "ocr_seconds": 100.9,
+    "wall_seconds": 100.94
+  }
+]

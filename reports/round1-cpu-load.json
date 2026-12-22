@@ -1,0 +1,17 @@
+{
+  "logical_processors": 8,
+  "before": [
+    {
+      "seconds": 5.0,
+      "process_cores": 0.0,
+      "total_cores": 0.987,
+      "other_cores": 0.987
+    }
+  ],
+  "during": {
+    "seconds": 32.84,
+    "process_cores": 1.998,
+    "total_cores": 3.537,
+    "other_cores": 1.539
+  }
+}

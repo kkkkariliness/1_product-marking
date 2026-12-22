@@ -1,0 +1,59 @@
+{
+  "browser": "Microsoft Edge 159.0.4402.55 headless blocked by sandbox; Flask test_client used",
+  "csv": "reports/tz1-readability-browser-check.csv",
+  "frames": [
+    {
+      "filename": "Труба №31854 Плавка №2023-В106305 Лист №192102000.jpg",
+      "format": "В",
+      "initial": [
+        "readable",
+        "readable"
+      ],
+      "edited": [
+        "readable",
+        "partial"
+      ]
+    },
+    {
+      "filename": "Труба №37226 Плавка №2023-V31062 Лист №10.jpg",
+      "format": "V",
+      "initial": [
+        "readable",
+        "unreadable"
+      ],
+      "edited": [
+        "partial",
+        "unreadable"
+      ]
+    },
+    {
+      "filename": "Труба №19980 Плавка №2023-Z30672 Лист №2.jpg",
+      "format": "Z",
+      "initial": [
+        "unreadable",
+        "partial"
+      ],
+      "edited": [
+        "unreadable",
+        "unreadable"
+      ]
+    }
+  ],
+  "checks": [
+    "six radio inputs: three heat, three sheet",
+    "save button starts disabled",
+    "one-field POST -> HTTP 400",
+    "both-field POST -> 302 and CSV row",
+    "reopen shows both saved choices",
+    "edit one field preserves the other",
+    "frame_readability recomputed",
+    "restart reloads saved values",
+    "filename, refs and OCR not rendered",
+    "full-size image route 200 image/jpeg"
+  ],
+  "unverified_in_real_browser": [
+    "radio click does not POST (JS/DOM interaction)",
+    "save becomes enabled after both choices (JS)",
+    "real click/save/edit flow in a browser"
+  ]
+}

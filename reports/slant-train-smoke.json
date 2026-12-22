@@ -1,0 +1,35 @@
+{
+  "angle": 33,
+  "seconds": 2.3,
+  "saved": {
+    "photo": "input.jpg",
+    "ocr_text": "10r2159\n电际电电电\n2023-B203536 100\n19160-2000\n12.00*3134*12040",
+    "ocr_confidence": 0.7874402821063995,
+    "ocr_status": "partial",
+    "threshold": 0.94,
+    "thresholds": {
+      "heat": 0.94,
+      "sheet": 0.975
+    },
+    "needs_review": {
+      "heat": true,
+      "sheet": true
+    },
+    "field_confidence": {
+      "heat": 0.9151783399283886,
+      "sheet": 0.7874402821063995
+    },
+    "recognized": {
+      "heat": "2023-В203536",
+      "sheet": "191602000"
+    },
+    "final": {
+      "heat": "2023-В203536",
+      "sheet": "191602000"
+    },
+    "manually_edited": {
+      "heat": false,
+      "sheet": false
+    }
+  }
+}

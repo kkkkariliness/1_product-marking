@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Считывание маркировки</title>
+<link rel="icon" href="data:,">
+<style>
+  :root { --ink:#3f2834; --accent:#9b3f63; --muted:#715467; --line:#e9cbd6; }
+  * { box-sizing:border-box; }
+  body { margin:auto; max-width:1200px; padding:24px; font:16px/1.45 "Segoe UI",sans-serif; background:#fff4f7; color:var(--ink); }
+  header,.row,.toolbar { display:flex; flex-wrap:wrap; align-items:center; gap:12px; }
+  header { justify-content:space-between; margin-bottom:18px; }
+  h1 { font-size:clamp(20px,3vw,27px); margin:0; letter-spacing:-.03em; }
+  button,.file-button { display:inline-block; font:600 15px "Segoe UI",sans-serif; color:white; background:var(--accent); padding:11px 16px; border-radius:7px; border:1px solid var(--accent); cursor:pointer; }
+  button:hover,.file-button:hover { filter:brightness(.93); }
+  .file-button,.toolbar button { background:white; color:var(--ink); border-color:var(--line); }
+  .file-button input { position:absolute; width:1px; opacity:0; }
+  :focus-visible,.file-button:focus-within { outline:3px solid #009fbe; outline-offset:3px; }
+  button:disabled { opacity:.48; cursor:default; }
+  main { display:grid; grid-template-columns:minmax(0,1fr) 350px; gap:18px; }
+  section,aside { border:1px solid var(--line); border-radius:12px; padding:18px; background:white; min-width:0; }
+  .toolbar { margin:12px 0 0; gap:8px; }
+  .toolbar button { padding:7px 11px; font-weight:500; }
+  #photo { color:var(--muted); font-size:14px; margin-bottom:12px; overflow-wrap:anywhere; }
+  #stage { display:grid; align-items:center; justify-items:center; min-height:310px; max-height:61vh; overflow:auto; background:#442c38; color:#fbe3ec; border-radius:8px; }
+  #preview { display:none; max-height:60vh; max-width:100%; cursor:zoom-in; }
+  #preview.large { max-width:none; max-height:none; justify-self:start; cursor:zoom-out; }
+  #message { font-weight:600; color:var(--accent); }
+  #message.partial,#message.not_recognized { color:#914500; }
+  #message.error,#export-error { color:#ac2020; }
+  #meta,small { font-size:14px; color:var(--muted); }
+  #meta { display:block; margin-top:10px; }
+  aside label { display:block; margin:16px 0; font-weight:600; }
+  aside input,textarea { width:100%; padding:10px; background:#fff9fb; border:1px solid var(--line); border-radius:6px; font:18px/1.4 Consolas,monospace; margin-top:5px; }
+  aside input.check { border:2px solid #b76305; background:#fff8e9; }
+  #save { width:100%; }
+  textarea { min-height:125px; resize:vertical; font-size:15px; }
+  details { margin-top:16px; }
+  summary { cursor:pointer; font-weight:600; }
+  a { color:var(--accent); }
+  @media(max-width:850px) { main { grid-template-columns:1fr; } body { padding:12px; } #stage { min-height:180px; } }
+
+:root{accent-color:#993d62}
+h1{color:#57263b;letter-spacing:-.025em}
+input:not([type=file]):not([type=checkbox]):not([type=radio]),select,textarea{border:1px solid #cda4b6;background-color:white;color:#402434;border-radius:7px}
+:focus-visible{outline:3px solid #963a65;outline-offset:3px}
+button,input::file-selector-button,.file-button{transition:background-color .15s ease}
+input::file-selector-button{border:1px solid #dfaec2;border-radius:7px;background:#fbe2ec;color:#6b2544;padding:9px 14px;font:600 15px "Segoe UI",sans-serif;cursor:pointer;margin-right:10px}
+input::file-selector-button:hover{background:#f6cddd}
+button:not(:disabled):hover{filter:brightness(.92)}
+button:disabled{cursor:default}
+summary{color:#74304d}
+</style>
+</head>
+<body>
+<header><h1>Маркировка металлических листов</h1>
+
+<div class="row">
+  <label class="file-button">Выбрать одно или несколько фото
+    <input type="file" multiple id="file" accept=".jpg,.jpeg,.png,image/jpeg,image/png">
+  </label>
+  <button id="run" disabled>Распознать</button>
+
+</div>
+
+</header>
+<section id="batch" hidden style="margin-bottom:16px">
+  <label for="picker">Кадр для просмотра и правки</label>
+  <select id="picker" style="width:100%;padding:8px;font:inherit;margin:6px 0"></select>
+  <progress id="progress" aria-label="Обработка очереди" style="accent-color:var(--accent)"></progress>
+  <span id="count" role="status"></span>
+  <div>JSON необходимо скачать для каждого нужного кадра до выбора новой очереди.</div>
+</section>
+<main>
+<section>
+<div id="photo">JPEG или PNG до 10 МБ</div>
+<div id="stage"><span id="empty">Необходимо выбрать фотографию листа</span><img id="preview" alt="Предварительный просмотр"></div>
+<div class="toolbar">
+<button id="turn" disabled>Повернуть на 90°</button>
+<button id="zoom" disabled>Масштаб 1:1</button>
+<button id="boxes" disabled>Скрыть рамки</button>
+</div>
+<span id="meta"></span>
+</section>
+<aside>
+
+<div id="message" role="status"></div>
+<div>
+  <label>Номер плавки <input id="heat" type="text" disabled><small></small></label>
+  <label>Номер листа <input id="sheet" type="text" disabled><small></small></label>
+  <button id="save" disabled>Скачать результат</button>
+</div>
+<div id="export-error" role="status"></div>
+<details id="export-result" hidden>
+  <summary>JSON для скачивания или копирования</summary>
+  <p><a id="download" download="marking-result.json">Скачать JSON</a></p>
+  <textarea id="export-json" readonly aria-label="Результат в формате JSON"></textarea>
+</details>
+</aside></main>
+<details open><summary>Исходный текст OCR</summary>
+<textarea readonly aria-label="Текст маркировки" id="result" placeholder="Здесь появится распознанный текст маркировки"></textarea>
+
+</details>
+<script>
+  const fileInput = document.getElementById('file');
+  const runButton = document.getElementById('run');
+  const preview = document.getElementById('preview');
+  const message = document.getElementById('message');
+  const result = document.getElementById('result');
+  const meta = document.getElementById('meta');
+
+  const heat = document.getElementById('heat');
+  const sheet = document.getElementById('sheet');
+  const save = document.getElementById('save');
+  const exportError = document.getElementById('export-error');
+  const exportResult = document.getElementById('export-result');
+  const download = document.getElementById('download');
+  const exportJson = document.getElementById('export-json');
+  let receipt = null;
+  let rotation = 0;
+  let annotated = '';
+  const turn = document.getElementById('turn');
+  const boxes = document.getElementById('boxes');
+  const zoom = document.getElementById('zoom');
+  function toggleZoom() {
+    zoom.textContent = preview.classList.toggle('large') ? 'Вписать' : 'Масштаб 1:1';
+  }
+  preview.onclick = zoom.onclick = toggleZoom;
+  let showRegions = true;
+  let revision = 0;
+  async function redraw() {
+    const current = ++revision;
+    const url = showRegions && annotated || preview.dataset.original;
+    if (!url || !rotation) {
+      if (url) preview.src = url;
+      return;
+    }
+    const source = new Image();
+    source.src = url;
+    try { await source.decode(); } catch { return; }
+    if (current !== revision) return;
+    const canvas = document.createElement('canvas');
+    const vertical = rotation % 180 !== 0;
+    canvas.width = vertical ? source.height : source.width;
+    canvas.height = vertical ? source.width : source.height;
+    const ctx = canvas.getContext('2d');
+    ctx.translate(canvas.width/2, canvas.height/2);
+    ctx.rotate(rotation * Math.PI/180);
+    ctx.drawImage(source, -source.width/2, -source.height/2);
+    preview.src = canvas.toDataURL();
+  }
+  turn.onclick = () => {
+    rotation = (rotation + 90) % 360;
+    redraw();
+  };
+  boxes.onclick = () => {
+    showRegions = !showRegions;
+    redraw();
+    boxes.textContent = showRegions ? 'Скрыть рамки' : 'Показать рамки';
+  };
+
+  function resetExport() {
+    exportError.textContent = '';
+    exportResult.hidden = true;
+    exportResult.open = false;
+    exportJson.value = '';
+    download.removeAttribute('href');
+  }
+
+  function resetResult() {
+    document.querySelectorAll('small').forEach(el => el.textContent = '');
+    for (const field of [heat,sheet]) field.classList.remove('check');
+    showRegions = true;
+    boxes.disabled = true;
+    boxes.textContent = 'Скрыть рамки';
+    annotated = '';
+    receipt = null;
+    heat.value = sheet.value = result.value = '';
+    heat.disabled = sheet.disabled = save.disabled = true;
+    resetExport();
+  }
+
+  for (const field of [heat, sheet]) field.addEventListener('input', () => {
+    resetExport();
+    const changed = field.value !== field.dataset.initial;
+    field.classList.toggle('check', changed ? !field.value.trim() : field.dataset.check === 'true');
+    field.nextElementSibling.textContent = !changed ? field.dataset.hint :
+      !field.value.trim() ? 'Поле пустое' :
+      field === heat && /^[VZ]/i.test(field.value) ? 'Введено вручную • год не указан' : 'Введено вручную';
+    const edited = [heat, sheet].some(el => el.value !== el.dataset.initial);
+    show(edited ? 'Необходимо проверить изменения и скачать результат.' : message.dataset.original,
+         edited ? 'partial' : message.dataset.status);
+  });
+
+  save.addEventListener('click', async () => {
+    resetExport();
+    const savedReceipt = receipt;
+    const heatValue = heat.value;
+    const sheetValue = sheet.value;
+    save.disabled = true;
+    try {
+      const response = await fetch('/save', {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({receipt: savedReceipt, heat: heatValue, sheet: sheetValue}),
+      });
+      if (receipt !== savedReceipt || heat.value !== heatValue || sheet.value !== sheetValue) return;
+      if (!response.ok) {
+        const error = await response.json().catch(() => null);
+        exportError.textContent = error?.error || `Сервер не сохранил результат (HTTP ${response.status}).`;
+        return;
+      }
+      const json = await response.text();
+      JSON.parse(json);
+      if (receipt !== savedReceipt || heat.value !== heatValue || sheet.value !== sheetValue) return;
+      exportJson.value = json;
+      download.href = 'data:application/json;charset=utf-8,' + encodeURIComponent(json);
+      exportResult.hidden = false;
+      exportResult.open = true;
+      download.click();
+    } catch (error) {
+      if (receipt === savedReceipt) {
+        exportError.textContent = exportResult.hidden
+          ? 'Не удалось получить JSON с сервера. Необходимо повторить сохранение.'
+          : 'Автоматическое скачивание не удалось. JSON доступен для скачивания или копирования ниже.';
+      }
+    } finally {
+      if (receipt === savedReceipt) save.disabled = false;
+    }
+  });
+
+  function show(text, kind) { message.textContent = text; message.className = kind || ''; }
+
+  const picker = document.getElementById('picker');
+  const batch = document.getElementById('batch');
+  const progress = document.getElementById('progress');
+  const count = document.getElementById('count');
+  let jobs = [], active = -1, busy = false;
+
+  function updateQueue() {
+    const done = jobs.filter(j => j.data || j.error).length;
+    progress.max = jobs.length || 1;
+    progress.value = done;
+    count.textContent = 'Обработано ' + done + ' из ' + jobs.length +
+      '. Ошибок файлов или запросов: ' + jobs.filter(j => j.error).length;
+    picker.disabled = busy;
+    runButton.disabled = busy || !jobs.some(j => (!j.data || jobs.length === 1) && !j.error);
+    runButton.textContent = jobs.length > 1 ? 'Распознать очередь' : 'Распознать';
+    for (const [i,j] of jobs.entries()) {
+      const status = j.error ? 'Ошибка' : !j.data ? 'В очереди' :
+        j.edits ? 'Исправлено' : j.data.status === 'ok' ? 'Готово' :
+        !j.data.heat && !j.data.sheet ? 'Не распознано' : 'Проверить';
+      picker.options[i].textContent = (i+1) + '. ' + j.file.name + ' – ' + status;
+    }
+  }
+
+  for (const field of [heat,sheet]) field.addEventListener('input', () => {
+    const j = jobs[active];
+    j.edits = heat.value === j.data.heat && sheet.value === j.data.sheet
+      ? null : {heat:heat.value, sheet:sheet.value};
+    updateQueue();
+  });
+
+  async function display(i) {
+    active = i;
+    picker.value = String(i);
+    const job = jobs[i], file = job?.file;
+    resetResult(); meta.textContent = ''; show('');
+    rotation = 0;
+    const current = ++revision;
+    if (preview.classList.contains('large')) toggleZoom();
+    document.getElementById('photo').textContent = file?.name || 'JPEG или PNG до 10 МБ';
+    const empty = document.getElementById('empty');
+    empty.hidden = false;
+    turn.disabled = zoom.disabled = true;
+    preview.style.display = 'none';
+    if (preview.dataset.original) URL.revokeObjectURL(preview.dataset.original);
+    delete preview.dataset.original;
+    preview.removeAttribute('src');
+    if (!file) return;
+    if (job.error) return show(job.error,'error');
+    preview.dataset.original = preview.src = URL.createObjectURL(file);
+    try { await preview.decode(); } catch {
+      if (current !== revision) return;
+      job.error = 'Файл повреждён или не является изображением. Необходимо выбрать другое фото.';
+      updateQueue();
+      return show(job.error,'error');
+    }
+    if (current !== revision) return;
+    empty.hidden = true;
+    preview.style.display = 'block';
+    turn.disabled = zoom.disabled = false;
+    if (!job.data) return;
+    const data = job.data;
+    download.download = jobs.length === 1 ? 'marking-result.json' : 'marking-' + (i+1) + '-' + file.name + '.json';
+      result.value = data.text;
+      heat.value = data.heat;
+      sheet.value = data.sheet;
+      for (const field of [heat, sheet]) {
+        const score = data.field_confidence[field.id] ?? data.confidence;
+        const hint = field.nextElementSibling;
+        const check = data.needs_review[field.id];
+        field.classList.toggle('check', check);
+        hint.style.cssText = 'display:block;padding:4px;color:' + (check ? '#ad5200' : 'inherit');
+        hint.textContent = !field.value ? 'Не распознано • требуется ручной ввод' :
+          score === 0 ? 'Подсказка по формату • требуется проверка' :
+          (score * 100).toFixed(1).replace('.', ',') + ' %' + (check ? ' • требуется проверка' : '');
+        if (field === heat && /^[VZ]/.test(field.value)) hint.textContent += ' • год не найден';
+        field.dataset.initial = field.value;
+        field.dataset.check = String(check);
+        field.dataset.hint = hint.textContent;
+      }
+      if (data.regions.length) {
+
+        const canvas = document.createElement('canvas');
+        const ctx = canvas.getContext('2d');
+        canvas.width = preview.naturalWidth;
+        canvas.height = preview.naturalHeight;
+        ctx.drawImage(preview, 0, 0);
+        ctx.strokeStyle = '#00dfad';
+        ctx.lineWidth = Math.max(2, canvas.width/600);
+        for (const quad of data.regions) {
+          ctx.beginPath();
+          for (const [x,y] of quad) ctx.lineTo(x*canvas.width, y*canvas.height);
+          ctx.closePath();
+          ctx.stroke();
+        }
+        preview.src = annotated = canvas.toDataURL();
+        boxes.disabled = false;
+      }
+      receipt = data.receipt;
+      heat.disabled = sheet.disabled = save.disabled = false;
+      message.dataset.original = !heat.value && !sheet.value
+        ? 'Номера не распознаны. Необходимо выбрать другой снимок или ввести значения вручную.'
+        : data.message || 'Оба поля распознаны';
+      message.dataset.status = data.status;
+      show(message.dataset.original, data.status);
+      meta.textContent = `Угол: ${data.angle}°, время: ${data.elapsed_seconds} с, уверенность OCR: ${Math.round(data.confidence * 100)} %`;
+
+    if (job.edits) {
+      heat.value = job.edits.heat;
+      sheet.value = job.edits.sheet;
+      for (const field of [heat,sheet]) field.dispatchEvent(new Event('input'));
+    }
+  }
+
+  picker.onchange = () => display(picker.selectedIndex);
+  fileInput.addEventListener('change', async () => {
+    jobs = Array.from(fileInput.files, file => ({file, error:
+      !/\.(jpe?g|png)$/i.test(file.name) ? 'Необходимо выбрать файл JPG или PNG.' :
+      file.size > 10 * 1024 * 1024 ? 'Файл больше 10 МБ. Необходимо уменьшить изображение.' : ''}));
+    batch.hidden = jobs.length < 2;
+    picker.replaceChildren();
+    jobs.forEach((j,i) => picker.add(new Option(j.file.name, String(i))));
+    updateQueue();
+    runButton.disabled = true;
+    await display(0);
+    updateQueue();
+  });
+
+  runButton.addEventListener('click', async () => {
+    if (busy) return;
+    if (jobs.length === 1 && jobs[0].data) {
+      jobs[0].data = jobs[0].edits = null;
+    }
+    busy = fileInput.disabled = true;
+    updateQueue();
+    try {
+      for (const [i,job] of jobs.entries()) {
+        if (job.data || job.error) continue;
+        await display(i);
+        if (job.error) continue;
+        show('Идёт распознавание…');
+        const form = new FormData();
+        form.append('image',job.file);
+        try {
+          const response = await fetch('/recognize',{method:'POST',body:form});
+          const data = await response.json();
+          if (!response.ok) job.error = data.error || 'Ошибка обработки файла.';
+          else job.data = data;
+        } catch {
+          job.error = 'Нет ответа от сервера. Необходимо проверить запуск и повторно выбрать фото.';
+        }
+        updateQueue();
+      }
+      await display(Math.max(0,jobs.findIndex(j => j.data)));
+    } finally {
+      busy = fileInput.disabled = false;
+      updateQueue();
+      if (jobs.length === 1 && jobs[0]?.data) runButton.disabled = false;
+    }
+  });
+</script>
+</body>
+</html>

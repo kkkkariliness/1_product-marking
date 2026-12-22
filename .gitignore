@@ -1,0 +1,22 @@
+images/
+data/rotated/
+demo/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+
+# Локальная среда и временные файлы
+.runtime/
+.venv-*/
+backups/
+.env
+.env.*
+!.env.example
+*.tmp
+.ruff_cache/
+.mypy_cache/
+~$*
+Thumbs.db
+/.runtime.zip

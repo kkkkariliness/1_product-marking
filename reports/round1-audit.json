@@ -1,0 +1,83 @@
+{
+  "tables": 2906,
+  "delta": {
+    "missing_dash": 1611,
+    "missing_year": 1295
+  },
+  "counts": {
+    "train": 2032,
+    "validation": 437,
+    "test": 437
+  },
+  "heats": {
+    "train": 178,
+    "validation": 39,
+    "test": 39
+  },
+  "missing_non_test_files": 0,
+  "split_sha256": "b13d0170bb42d16ce26902a4b90d67f672c0058f5731d142433272b522c0975d",
+  "historical_audit": {
+    "uncertain": 107,
+    "fields_confirmed": 48,
+    "partial": 45
+  },
+  "historical_non_test": {
+    "uncertain": 99,
+    "partial": 34,
+    "fields_confirmed": 41
+  },
+  "signatures": {
+    "train": 161,
+    "validation": 39
+  },
+  "excluded_frames": 17,
+  "residual_heats": 37,
+  "residual_frames": 420,
+  "logs": {
+    "audit": {
+      "total_overlap": 26,
+      "remaining": 24,
+      "remaining_heats": 13,
+      "frames_if_whole_heats_removed": 142
+    },
+    "old_readability": {
+      "total_overlap": 90,
+      "remaining": 85,
+      "remaining_heats": 25,
+      "frames_if_whole_heats_removed": 26
+    },
+    "old_estimate": {
+      "total_overlap": 10,
+      "remaining": 9,
+      "remaining_heats": 5,
+      "frames_if_whole_heats_removed": 299
+    },
+    "old_experiments": {
+      "total_overlap": 18,
+      "remaining": 17,
+      "remaining_heats": 10,
+      "frames_if_whole_heats_removed": 222
+    },
+    "blocked_pilot": {
+      "total_overlap": 30,
+      "remaining": 28,
+      "remaining_heats": 24,
+      "frames_if_whole_heats_removed": 85
+    },
+    "audit_and_experiments_union": {
+      "total_overlap": 41,
+      "remaining": 38,
+      "remaining_heats": 16,
+      "frames_if_whole_heats_removed": 126
+    },
+    "union_with_readability": {
+      "total_overlap": 126,
+      "remaining": 118,
+      "remaining_heats": 27,
+      "frames_if_whole_heats_removed": 18
+    }
+  },
+  "pilot": {
+    "blocked_no_key": 30
+  }
+}

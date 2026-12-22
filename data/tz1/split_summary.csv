@@ -1,0 +1,10 @@
+format,split,images,heats
+V,train,317,36
+V,validation,68,8
+V,test,68,8
+Z,train,588,62
+Z,validation,127,14
+Z,test,127,14
+В,train,1127,80
+В,validation,242,17
+В,test,242,17

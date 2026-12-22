@@ -1,0 +1,26 @@
+{
+  "signatures": {
+    "pages": 200,
+    "images": 200,
+    "unique": 200,
+    "resume": true,
+    "real_records": 0,
+    "pending": 200
+  },
+  "bindings": {
+    "pages": 204,
+    "images": 204,
+    "unique": 204,
+    "resume": true,
+    "real_records": 0,
+    "pending": 204
+  },
+  "errors": {
+    "pages": 6,
+    "images": 6,
+    "unique": 6,
+    "resume": true,
+    "real_records": 0,
+    "pending": 6
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "source_frames": 204,
+  "proposed": 388,
+  "rejected": {
+    "outside": 63,
+    "small_or_vertical": 17
+  },
+  "candidates": 308,
+  "formats": {
+    "В": 216,
+    "Z": 61,
+    "V": 31
+  },
+  "frames": 158,
+  "heats": 77,
+  "other_split_heats": 0,
+  "candidate_sha256": "1a6b438d5eb5d32f0e92de5b6bd292f27523db9e8add2a39cd049263864ff8f9",
+  "reviewed": 0,
+  "approved": 0,
+  "pending": 308,
+  "training_zip": null
+}

@@ -1,0 +1,91 @@
+{
+  "threshold": 0.85,
+  "all": {
+    "n": 437,
+    "correct": [
+      114,
+      125,
+      68
+    ],
+    "edits": 4552,
+    "length": 7569,
+    "cer": 0.6014,
+    "confident": 36,
+    "review": 353,
+    "mean": 5.027
+  },
+  "В": {
+    "n": 242,
+    "correct": [
+      114,
+      79,
+      68
+    ],
+    "edits": 2617,
+    "length": 5082,
+    "cer": 0.515,
+    "confident": 25,
+    "review": 159,
+    "mean": 4.641
+  },
+  "V": {
+    "n": 68,
+    "correct": [
+      0,
+      27,
+      0
+    ],
+    "edits": 573,
+    "length": 863,
+    "cer": 0.664,
+    "confident": 4,
+    "review": 68,
+    "mean": 5.114
+  },
+  "Z": {
+    "n": 127,
+    "correct": [
+      0,
+      19,
+      0
+    ],
+    "edits": 1362,
+    "length": 1624,
+    "cer": 0.8387,
+    "confident": 7,
+    "review": 126,
+    "mean": 5.715
+  },
+  "0.7": {
+    "accepted": 289,
+    "wrong": 51
+  },
+  "0.75": {
+    "accepted": 284,
+    "wrong": 47
+  },
+  "0.8": {
+    "accepted": 279,
+    "wrong": 44
+  },
+  "0.85": {
+    "accepted": 266,
+    "wrong": 36
+  },
+  "0.9": {
+    "accepted": 226,
+    "wrong": 21
+  },
+  "0.95": {
+    "accepted": 154,
+    "wrong": 6
+  },
+  "0.98": {
+    "accepted": 60,
+    "wrong": 2
+  },
+  "0.99": {
+    "accepted": 32,
+    "wrong": 1
+  }
+}

@@ -1,0 +1,4 @@
+filename,marking_format,split,ref_heat,ref_heat_eval,ref_sheet,heat,sheet,status,confidence,elapsed,angle,heat_correct,sheet_correct,both_correct,heat_edits,heat_length,sheet_edits,sheet_length,edits,length,ocr_text
+Труба №31854 Плавка №2023-В106305 Лист №192102000.jpg,В,validation,2023-В106305,2023-В106305,192102000,2023-В106305,192102000,ok,0.8202737314360482,86.88385220000055,90,1,1,1,0,12,0,9,0,21,MMK | 2023-В106305 | 10R295 | 19210-2000 | 12.003134*20 | 10C | 140
+Труба №37226 Плавка №2023-V31062 Лист №10.jpg,V,validation,2023-V31062,V31062,10,V31042,10,partial,0.6325719753901163,83.16734209999959,270,0,1,0,1,6,0,2,1,8,1070107 0 V31042 2815 10 | C.42P.2 19 2491 11120 | 
+Труба №19980 Плавка №2023-Z30672 Лист №2.jpg,Z,validation,2023-Z30672,Z30672,2,,,partial,0.417552371819814,83.2168915000002,90,0,0,0,6,6,1,1,7,7,0Z02100776 | E81 7190 | 

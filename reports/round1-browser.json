@@ -1,0 +1,143 @@
+[
+  {
+    "reference": {
+      "format": "В",
+      "photo": "Труба №31854 Плавка №2023-В106305 Лист №192102000.jpg",
+      "heat": "2023-В106305",
+      "sheet": "192102000"
+    },
+    "screen": {
+      "heat": "2023-В106305",
+      "sheet": "192102000",
+      "result": "MMK10RZEJ\n2023-B1063051C0\n19210-2000\n12.003134*12040",
+      "message": "Оба поля распознаны",
+      "meta": "Угол: 0°, время: 1.1 с, уверенность OCR: 94 %",
+      "save": true
+    },
+    "download": {
+      "photo": "В.jpg",
+      "ocr_text": "MMK10RZEJ\n2023-B1063051C0\n19210-2000\n12.003134*12040",
+      "ocr_confidence": 0.9428455511728923,
+      "ocr_status": "ok",
+      "threshold": 0.94,
+      "thresholds": {
+        "heat": 0.94,
+        "sheet": 0.975
+      },
+      "needs_review": {
+        "heat": false,
+        "sheet": false
+      },
+      "field_confidence": {
+        "heat": 0.9428455511728923,
+        "sheet": 0.9921273946762085
+      },
+      "recognized": {
+        "heat": "2023-В106305",
+        "sheet": "192102000"
+      },
+      "final": {
+        "heat": "2023-В106305",
+        "sheet": "001000001"
+      },
+      "manually_edited": {
+        "heat": false,
+        "sheet": true
+      }
+    }
+  },
+  {
+    "reference": {
+      "format": "V",
+      "photo": "Труба №37226 Плавка №2023-V31062 Лист №10.jpg",
+      "heat": "2023-V31062",
+      "sheet": "10"
+    },
+    "screen": {
+      "heat": "V31062",
+      "sheet": "10",
+      "result": "“进\n10701070V31062281510\n0-M2C.42P2192491 11120",
+      "message": "Распознано не полностью: проверьте текст и исправьте его вручную.",
+      "meta": "Угол: 270°, время: 4.4 с, уверенность OCR: 69 %",
+      "save": true
+    },
+    "download": {
+      "photo": "V.jpg",
+      "ocr_text": "“进\n10701070V31062281510\n0-M2C.42P2192491 11120",
+      "ocr_confidence": 0.69,
+      "ocr_status": "partial",
+      "threshold": 0.94,
+      "thresholds": {
+        "heat": 0.94,
+        "sheet": 0.975
+      },
+      "needs_review": {
+        "heat": true,
+        "sheet": false
+      },
+      "field_confidence": {
+        "heat": 0.69,
+        "sheet": 0.9764356464147568
+      },
+      "recognized": {
+        "heat": "V31062",
+        "sheet": "10"
+      },
+      "final": {
+        "heat": "2020-V31062",
+        "sheet": "10"
+      },
+      "manually_edited": {
+        "heat": true,
+        "sheet": false
+      }
+    }
+  },
+  {
+    "reference": {
+      "format": "Z",
+      "photo": "Труба №41370 Плавка №2023-Z32230 Лист №10.jpg",
+      "heat": "2023-Z32230",
+      "sheet": "10"
+    },
+    "screen": {
+      "heat": "Z32230",
+      "sheet": "10",
+      "result": "hirdotr\n1.1\n000Z32230218610\nC.39P.2 17249512020",
+      "message": "Распознано не полностью: проверьте текст и исправьте его вручную.",
+      "meta": "Угол: 270°, время: 3.7 с, уверенность OCR: 69 %",
+      "save": true
+    },
+    "download": {
+      "photo": "Z.jpg",
+      "ocr_text": "hirdotr\n1.1\n000Z32230218610\nC.39P.2 17249512020",
+      "ocr_confidence": 0.69,
+      "ocr_status": "partial",
+      "threshold": 0.94,
+      "thresholds": {
+        "heat": 0.94,
+        "sheet": 0.975
+      },
+      "needs_review": {
+        "heat": true,
+        "sheet": true
+      },
+      "field_confidence": {
+        "heat": 0.69,
+        "sheet": 0.9112705330053965
+      },
+      "recognized": {
+        "heat": "Z32230",
+        "sheet": "10"
+      },
+      "final": {
+        "heat": "Z32230",
+        "sheet": "01"
+      },
+      "manually_edited": {
+        "heat": false,
+        "sheet": true
+      }
+    }
+  }
+]

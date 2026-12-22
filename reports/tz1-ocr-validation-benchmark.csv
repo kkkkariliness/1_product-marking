@@ -1,0 +1,10 @@
+filename,marking_format,split,heat_readability,sheet_readability,frame_readability,review_status,note
+Труба №31854 Плавка №2023-В106305 Лист №192102000.jpg,В,validation,readable,readable,readable,not_rechecked,model visual labels
+Труба №30734 Плавка №2023-В306000 Лист №192301001.jpg,В,validation,readable,readable,readable,not_rechecked,model visual labels
+Труба №19065 Плавка №2023-В203518 Лист №190402001.jpg,В,validation,partial,unreadable,partial,model_rechecked,model visual labels
+Труба №37226 Плавка №2023-V31062 Лист №10.jpg,V,validation,readable,readable,readable,model_rechecked,model visual labels
+Труба №37228 Плавка №2023-V31062 Лист №11.jpg,V,validation,readable,partial,partial,model_rechecked,model visual labels
+Труба №37327 Плавка №2023-V31063 Лист №21.jpg,V,validation,partial,unreadable,partial,model_rechecked,model visual labels
+Труба №19980 Плавка №2023-Z30672 Лист №2.jpg,Z,validation,unreadable,unreadable,unreadable,model_rechecked,model visual labels
+Труба №41370 Плавка №2023-Z32230 Лист №10.jpg,Z,validation,readable,readable,readable,not_rechecked,model visual labels
+Труба №42568 Плавка №2023-Z32267 Лист №9.jpg,Z,validation,partial,unreadable,partial,model_rechecked,model visual labels
